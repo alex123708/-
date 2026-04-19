@@ -40,12 +40,9 @@
 
 ## インストール / 安装
 
-### 1. リポジトリをクローン / 克隆仓库
+### 1. インストール / 安装Python
+https://www.python.org/
 
-```bash
-git clone https://github.com/你的用户名/japanese-voice-input.git
-cd japanese-voice-input
-```
 
 ### 2. 依存パッケージをインストール / 安装依赖
 
