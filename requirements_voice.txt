@@ -1,0 +1,11 @@
+# 日本語音声入力ツール - 依赖列表
+# pip install -r requirements_voice.txt
+
+openai>=1.0.0
+sounddevice
+soundfile
+numpy
+pyautogui
+pynput
+
+pip install openai sounddevice soundfile numpy pyautogui pynput
